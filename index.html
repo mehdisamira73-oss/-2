@@ -3,99 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <title>الخطوط الملكية المغربية - Pro Max</title>
-<style>
-body {margin:0;font-family:Arial;direction:rtl;background:#f4f4f4;text-align:center;}
-header{background:#c8102e;color:white;padding:20px;}
-nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;}
-nav a:hover{text-decoration:underline;}
-.slider{position:relative;width:90%;height:400px;overflow:hidden;border-radius:15px;margin:20px auto;}
-.slide{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out;}
-.slide.active{opacity:1;}
-.slider-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-shadow:0 0 15px black;}
-.btn{display:inline-block;margin-top:20px;background:white;color:#c8102e;padding:12px 30px;border-radius:25px;text-decoration:none;font-weight:bold;}
-.destinations{padding:40px 20px;text-align:center;}
-.cards{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;margin-top:20px;}
-.card{background:white;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);width:160px;text-align:center;transition:transform 0.3s;}
-.card:hover{transform:scale(1.05);}
-.card img{width:80px;height:80px;object-fit:cover;margin-bottom:10px;}
-form{max-width:400px;margin:20px auto;background:white;padding:25px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
-input,select,textarea,button{width:100%;padding:12px;margin:10px 0;font-size:16px;}
-button{background:#c8102e;color:white;border:none;border-radius:25px;cursor:pointer;}
-button:hover{opacity:0.9;}
-.contact-box{background:white;width:80%;margin:20px auto;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);font-size:18px;}
-textarea{height:100px;}
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
 <h1>✈️ الخطوط الملكية المغربية</h1>
 <nav>
-<a href="#">الرئيسية</a>
-<a href="#flights">الرحلات</a>
-<a href="#booking">الحجز</a>
-<a href="#contact">اتصل بنا</a>
+<a href="index.html">الرئيسية</a>
+<a href="flights.html">الرحلات</a>
+<a href="booking.html">الحجز</a>
+<a href="contact.html">اتصل بنا</a>
 </nav>
 </header>
 
-<!-- Slider الصور -->
 <section class="hero">
 <div class="slider">
-<img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" class="slide active">
-<img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" class="slide">
-<img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" class="slide">
+<img src="images/airplane1.jpg" class="slide active">
+<img src="images/airplane2.jpg" class="slide">
+<img src="images/airplane3.jpg" class="slide">
 </div>
 <div class="slider-text">
 <h2>سافر داخل المغرب براحة وأمان</h2>
 <p>رحلات داخلية بين جميع المدن المغربية</p>
-<a href="#booking" class="btn">احجز الآن</a>
+<a href="booking.html" class="btn">احجز الآن</a>
 </div>
 </section>
 
-<!-- الوجهات المغربية -->
 <section class="destinations">
 <h2>وجهاتنا المغربية</h2>
 <div class="cards">
-<div class="card"><img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" alt="Casablanca"><p>الدار البيضاء</p></div>
-<div class="card"><img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" alt="Marrakech"><p>مراكش</p></div>
-<div class="card"><img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" alt="Rabat"><p>الرباط</p></div>
-<div class="card"><img src="/mnt/data/A_composite_screenshot_of_a_Moroccan_airline_websi.png" alt="Tanger"><p>طنجة</p></div>
+<div class="card"><img src="images/casablanca.png" alt="Casablanca"><p>الدار البيضاء</p></div>
+<div class="card"><img src="images/marrakech.png" alt="Marrakech"><p>مراكش</p></div>
+<div class="card"><img src="images/rabat.png" alt="Rabat"><p>الرباط</p></div>
+<div class="card"><img src="images/tanger.png" alt="Tanger"><p>طنجة</p></div>
 </div>
 </section>
 
-<!-- صفحة الحجز -->
-<section id="booking">
-<h2>حجز رحلة</h2>
-<form>
-<input type="text" placeholder="الاسم الكامل" required>
-<input type="email" placeholder="البريد الإلكتروني" required>
-<select required><option value="">من</option><option>الدار البيضاء</option><option>مراكش</option><option>طنجة</option></select>
-<select required><option value="">إلى</option><option>أكادير</option><option>فاس</option><option>العيون</option></select>
-<input type="date" required>
-<button type="submit">تأكيد الحجز</button>
-</form>
-</section>
-
-<!-- اتصل بنا -->
-<section id="contact">
-<h2>اتصل بنا</h2>
-<div class="contact-box">
-<p>📞 الهاتف: 0653092591</p>
-<p>📧 البريد الإلكتروني: contact@ram-maroc.ma</p>
-<p>📍 المملكة المغربية</p>
-</div>
-<form>
-<input type="text" placeholder="الاسم الكامل" required>
-<input type="email" placeholder="البريد الإلكتروني" required>
-<textarea placeholder="اكتب رسالتك هنا..." required></textarea>
-<button type="submit">إرسال الرسالة</button>
-</form>
-</section>
-
-<script>
-let slides=document.querySelectorAll('.slide');
-let current=0;
-function nextSlide(){slides[current].classList.remove('active');current=(current+1)%slides.length;slides[current].classList.add('active');}
-setInterval(nextSlide,4000);
-</script>
+<script src="js/script.js"></script>
 </body>
 </html>
